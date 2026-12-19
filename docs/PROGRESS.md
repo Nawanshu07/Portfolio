@@ -446,3 +446,7 @@ Changed `docs/TASKS.md` and `docs/PROGRESS.md` for this review. The identified i
 Constrained the portrait hero grid and scaled its name to fit narrow screens. Gave the mobile Recent work label a cobalt accent and the project arrows outlined circular treatments with more room in each row. Desktop styles remain outside these mobile rules.
 
 Changed `src/index.css`, `docs/TASKS.md`, and `docs/PROGRESS.md`. The production build passed. Edge checked Home, Work, About, Contact, and Xwhispers at 320×640, 390×844, 430×932, 768×1024, 844×390, and 1440×900 with no horizontal overflow. Reviewed the 390px homepage screenshot and tested touch navigation to a project and Contact plus message entry. Physical-device checks and the contact draft issue remain open. Changes are local.
+
+## 2026-12-19 project update
+
+Updated src/pages.ts and docs/INFO.md with the featured trio and full Work list. Shake Sound has no public link. Updated docs/TASKS.md and docs/PROGRESS.md. Production build passed. Edge loaded Home, Work and eight project pages at 320, 390 and 1440 px without horizontal page overflow. Live deployment unverified.

@@ -20,3 +20,5 @@
 - [x] Animate the Contact page social arrows diagonally on hover and focus.
 - [x] Fix homepage horizontal overflow and refine the mobile project list.
 - [ ] Preserve or warn about contact drafts before navigation.
+
+- [x] Feature FetchN7, Notch UnseenN7 and Xwhispers and expand Work to eight projects.
